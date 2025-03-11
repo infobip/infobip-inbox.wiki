@@ -1,6 +1,6 @@
 # Attributes
 
-The following are descriptions of the attributes that can be passed to the iFrame or Web Component component:
+The following are descriptions of the attributes that can be passed to the **iFrame** or **Web Component** component:
 
 - `authToken` *(required)*: The authentication token used to access the Inbox API. This token should be generated and
   injected by the backend as part of a more secure authentication flow (after a PAR request).

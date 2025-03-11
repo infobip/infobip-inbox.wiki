@@ -5,7 +5,7 @@ contact center solution (CCaaS), into your web applications.
 
 Table of contents:
 - [Authorization](https://github.com/infobip/infobip-inbox/wiki/Authorization)
-- [Inbox SDK](https://github.com/infobip/infobip-inbox/wiki/Infobip-SDK)
-- [Inbox iFrame](https://github.com/infobip/infobip-inbox/wiki/Infobip-iFrame)
+- [Inbox SDK](https://github.com/infobip/infobip-inbox/wiki/Inbox-SDK)
+- [Inbox iFrame](https://github.com/infobip/infobip-inbox/wiki/Inbox-iFrame)
 - [Inbox Web Component](https://github.com/infobip/infobip-inbox/wiki/Inbox-Web-Component)
 - [Attributes](https://github.com/infobip/infobip-inbox/wiki/Attributes)

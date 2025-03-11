@@ -1,5 +1,3 @@
-# Inbox Web Component
-
 ## How to use
 
 Releases of Inbox Web Component are hosted on a CDN and can be included directly in your web application using a
@@ -49,6 +47,10 @@ infobipInbox.setAttribute('senders', JSON.stringify([{ number: '<number>', chann
 ...
 document.body.appendChild(infobipInbox);
 ```
+
+## Attributes
+
+Please visit: https://github.com/infobip/infobip-inbox/wiki/Attributes
 
 ## Events
 

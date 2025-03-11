@@ -1,5 +1,3 @@
-# Inbox iFrame
-
 ## How to use
 
 The iFrame implementation of the Inbox application differs from regular iFrame usage in that you don't include
@@ -53,6 +51,10 @@ parameter.
   `document.querySelector`) or reference to resolved DOM node where the `iframe` should be rendered. You are
   responsible for configuring the size of this element (e.g., using CSS or using element's `style` attribute to set its
   width and height). If no element is specified, the `iframe` will default to rendering within `document.body`.
+
+## Attributes
+
+Please visit: https://github.com/infobip/infobip-inbox/wiki/Attributes
 
 ## Events
 

@@ -1,5 +1,3 @@
-## Inbox SDK
-
 ### SDK documentation
 
 Documentation for the Inbox SDK, detailing all methods along with their input and output parameters, is provided with

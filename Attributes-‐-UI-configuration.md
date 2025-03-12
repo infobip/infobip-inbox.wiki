@@ -27,7 +27,7 @@ export type UiConfig = {
 
 ### Labels configuration
 
-![](./Inbox_Labels.svg)
+![Labels configuration](https://github.com/infobip/infobip-inbox/blob/main/assets/Inbox_Labels.svg)
 
 ```typescript
 /**
@@ -82,7 +82,7 @@ export type UiLabelsConfig = {
 
 ### Layout configuration
 
-![](./Inbox_Layout.svg)
+![Layout configuration](https://github.com/infobip/infobip-inbox/blob/main/assets/Inbox_Layout.svg)
 
 ```typescript
 /**
@@ -128,7 +128,7 @@ export type UiLayoutConfig = {
 
 ### Theme configuration
 
-![](./Inbox_Theme.svg)
+![Theme configuration](https://github.com/infobip/infobip-inbox/blob/main/assets/Inbox_Theme.svg)
 
 ```typescript
 /**

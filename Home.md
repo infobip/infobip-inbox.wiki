@@ -3,9 +3,14 @@
 Infobip Inbox is a solution for embedding [Infobip Conversations](https://www.infobip.com/docs/conversations), a cloud
 contact center solution (CCaaS), into your web applications.
 
-**Table of contents:**
+### Table of contents
+
+#### Setup:
 - [Authorization](https://github.com/infobip/infobip-inbox/wiki/Authorization)
-- [Inbox SDK](https://github.com/infobip/infobip-inbox/wiki/Inbox-SDK)
-- [Inbox iFrame](https://github.com/infobip/infobip-inbox/wiki/Inbox-iFrame)
+
+#### Implementations:
+- [Inbox SDK](https://github.com/infobip/infobip-inbox/wiki/Infobip-SDK)
+- [Inbox iFrame](https://github.com/infobip/infobip-inbox/wiki/Infobip-iFrame)
 - [Inbox Web Component](https://github.com/infobip/infobip-inbox/wiki/Inbox-Web-Component)
+
 
